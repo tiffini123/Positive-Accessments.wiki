@@ -1,0 +1,1 @@
+While most insurance companies will cover most of our services please call if you have any questions concerning billing
